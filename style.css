@@ -133,7 +133,7 @@ will-change: transform,opacity;
     transform: scaleX(0);
 }
 
-.slider-progress-bar{
+.slider-progressbar{
     position: absolute;
     top: 0;
     right: 0;
